@@ -1,0 +1,15 @@
+  597  cat result-mq-ipc.txt
+  598  ./sender
+  599  ./receiver > result-mq-ipc.txt
+  600  cat result-mq-ipc.txt
+  601  cd ..
+  602  ls
+  603  tree
+  604  cd ..
+  605  ls
+  606  cd class_activity2
+  607  ls
+  608  tree
+  609  ./forkchild > result_forkchild.txt
+  610  cat result_forkchild.txt
+  611  history | tail -n 15 > command_used_forkchild.txt

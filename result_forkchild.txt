@@ -1,0 +1,5 @@
+Parent process: child created with PID 307164
+command_used_forkchild.txt
+forkchild
+forkchild.c
+result_forkchild.txt
